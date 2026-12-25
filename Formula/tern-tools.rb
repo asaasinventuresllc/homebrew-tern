@@ -7,21 +7,21 @@ class TernTools < Formula
   on_macos do
     on_arm do
       url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-darwin-universal.tar.gz"
-      sha256 "0a505e92833aa9e4ba1aef4d3d2e35cb3d36b1d2a5435ac56a30ac1c293566cc"
+      sha256 "ae5654017eb9ec87828b6edd5f522b490d37c012e97ae37c9e20f92420de039b"
     end
     on_intel do
       url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-darwin-universal.tar.gz"
-      sha256 "0a505e92833aa9e4ba1aef4d3d2e35cb3d36b1d2a5435ac56a30ac1c293566cc"
+      sha256 "ae5654017eb9ec87828b6edd5f522b490d37c012e97ae37c9e20f92420de039b"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-linux-aarch64.tar.gz"
-      sha256 "4c219f159f146929c33eb37c0af21fc8e9dba884fc973919cea687eb91762bfb"
+      sha256 "06aa4d95b58194aaae6c0bccbc16b0410f25f620604b0d50bd0c99fae7fc9a5d"
     end
     on_intel do
       url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-linux-x86_64.tar.gz"
-      sha256 "4dc72da70231b032c23d2bff9b6faf4eef4bab87bd670b6760f35717d9284680"
+      sha256 "d7ccb3befb7f19755e240ddd754cb08d9f03a99e073a229243d7a13e3fb6d791"
     end
   end
 
