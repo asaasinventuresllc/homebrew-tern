@@ -6,22 +6,22 @@ class TernTools < Formula
   # The macOS build is universal, so both CPU branches point at the same file.
   on_macos do
     on_arm do
-      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.13/tern-tools-0.0.13-darwin-universal.tar.gz"
-      sha256 "92c470f06f5aff2d6d501f166e8b8df9717ebb172338466878519f4aad2e4f76"
+      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-darwin-universal.tar.gz"
+      sha256 "0a505e92833aa9e4ba1aef4d3d2e35cb3d36b1d2a5435ac56a30ac1c293566cc"
     end
     on_intel do
-      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.13/tern-tools-0.0.13-darwin-universal.tar.gz"
-      sha256 "92c470f06f5aff2d6d501f166e8b8df9717ebb172338466878519f4aad2e4f76"
+      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-darwin-universal.tar.gz"
+      sha256 "0a505e92833aa9e4ba1aef4d3d2e35cb3d36b1d2a5435ac56a30ac1c293566cc"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.13/tern-tools-0.0.13-linux-aarch64.tar.gz"
-      sha256 "8792ee22def344ea9476ebf8d89b4f17fb370a18f400b089582a00ef8e9cd31e"
+      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-linux-aarch64.tar.gz"
+      sha256 "4c219f159f146929c33eb37c0af21fc8e9dba884fc973919cea687eb91762bfb"
     end
     on_intel do
-      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.13/tern-tools-0.0.13-linux-x86_64.tar.gz"
-      sha256 "bf7365f9c951462f03fa1a649bab36a6a0bf8bf99d7bf17005176d1f47e0a8e0"
+      url "https://github.com/asaasinventuresllc/Tern/releases/download/v0.0.14/tern-tools-0.0.14-linux-x86_64.tar.gz"
+      sha256 "4dc72da70231b032c23d2bff9b6faf4eef4bab87bd670b6760f35717d9284680"
     end
   end
 
